@@ -1,0 +1,186 @@
+# Day 1 Learning: Variables and Assigning Values
+
+print("Day 1 Learning\n")
+
+# -------------------------------
+# VARIABLES AND ASSIGNING VALUES
+# -------------------------------
+# Syntax: <variable_name> = <value>
+
+# Integer
+a = 2
+print("Integer value (a):", a)  # Output: 2
+
+# Large Integer
+b = 9223372036854775807
+print("Large Integer value (b):", b)  # Output: 9223372036854775807
+
+# Floating point
+pi = 3.14
+print("Float value (pi):", pi)  # Output: 3.14
+
+# String (single character)
+c = 'A'
+print("Character value (c):", c)  # Output: A
+
+# String (multiple characters)
+name = 'John Doe'
+print("String value (name):", name)  # Output: John Doe
+
+# Boolean
+q = True
+print("Boolean value (q):", q)  # Output: True
+
+# None (represents null/empty)
+x = None
+print("None value (x):", x)  # Output: None
+
+# -------------------------------
+# PYTHON KEYWORDS
+# -------------------------------
+# We cannot use Python keywords as variable names
+import keyword
+print("\nPython Keywords:")
+print(keyword.kwlist)  # Prints the list of all keywords
+
+# -------------------------------
+# VARIABLE NAMING RULES
+# -------------------------------
+
+"""
+1. Variable names must start with a letter (A-Z or a-z) or underscore (_)
+    Examples:
+        x = 10        Valid
+        _y = 20       Valid
+        9x = 30       Invalid (starts with a number)
+        $z = 40       Invalid (starts with symbol)
+
+2. The rest of the variable name can contain letters, numbers, and underscores
+    Example:
+        has_0_in_it = 100  Valid
+
+3. Variable names are case sensitive
+    Example:
+        x = 5
+        X = 10
+        print(x)  # 5
+        print(X)  # 10
+"""
+
+# -------------------------------
+# CHECKING DATA TYPES
+# -------------------------------
+print("\n--- Data Types ---")
+
+a = 2
+print("Type of a:", type(a))  # <class 'int'>
+
+b = 9223372036854775807
+print("Type of b:", type(b))  # <class 'int'>
+
+pi = 3.14
+print("Type of pi:", type(pi))  # <class 'float'>
+
+c = 'A'
+print("Type of c:", type(c))  # <class 'str'>
+
+name = 'John'
+print("Type of name:", type(name))  # <class 'str'>
+
+q = True
+print("Type of q:", type(q))  # <class 'bool'>
+
+x = None
+print("Type of x:", type(x))  # <class 'NoneType'>
+
+# -------------------------------
+# ASSIGNMENT EXPLANATION
+# -------------------------------
+"""
+When you assign a value like a = 10, the variable 'a' refers to the object 10 in memory.
+The = operator assigns the reference on the right to the variable name on the left.
+Example:
+    a_name = an_object
+"""
+
+# -------------------------------
+# MULTIPLE ASSIGNMENTS
+# -------------------------------
+
+# Assigning multiple variables in one line
+a, b, c = (1, 2, 3)
+print("\nMultiple assignment (a, b, c):", a, b, c)  # Output: 1 2 3
+
+# Incorrect assignment - Not enough values
+# a, b, c = 1, 2
+#  Raises: ValueError: not enough values to unpack (expected 3, got 2)
+
+# Incorrect assignment - Too many values
+# a, b = 1, 2, 3
+#  Raises: ValueError: too many values to unpack (expected 2)
+
+# Assigning a single value to multiple variables
+a = b = c = 1
+print("Single value to multiple variables (a=b=c=1):", a, b, c)
+
+# Changing one of the variables
+b = 2
+print("After changing b to 2:", a, b, c)
+# Output: a = 1, b = 2, c = 1
+
+# -------------------------------
+# MUTABLE VS IMMUTABLE ASSIGNMENT
+# -------------------------------
+
+print("\n--- Mutable vs Immutable Assignment ---")
+
+# Immutable type (int)
+x = y = 10
+x = 15
+print("Immutable y after x changed:", y)  # y is still 10
+
+# Mutable type (list)
+x = y = [7, 8, 9]
+x = [13, 8, 9]  # Reassigning x to a new list
+print("List y after x is reassigned:", y)  # Output: [7, 8, 9]
+
+# Mutating the list via x
+x = y = [7, 8, 9]
+x[0] = 13  # Modifying the list itself
+print("List y after x[0] is changed:", y)  # Output: [13, 8, 9]
+
+"""
+x and y refer to the same list object [7, 8, 9]
+Modifying the list through x also changes it for y
+"""
+
+# -------------------------------
+# NESTED LISTS
+# -------------------------------
+
+print("\n--- Nested Lists ---")
+
+x = [1, 2, [3, 4, 5], 6, 7]  # A list with another list inside
+print("Nested list element (x[2]):", x[2])      # Output: [3, 4, 5]
+print("Accessing inner list item (x[2][1]):", x[2][1])  # Output: 4
+
+# -------------------------------
+# DYNAMIC TYPING IN PYTHON
+# -------------------------------
+print("\n--- Dynamic Typing ---")
+
+a = 2
+print("Initial type and value (a):", a, type(a))  # Output: 2 <class 'int'>
+
+a = "New value"
+print("New type and value (a):", a, type(a))  # Output: New value <class 'str'>
+
+"""
+In Python, variables are dynamically typed.
+You can reassign a variable to a different type at any time.
+"""
+
+# -------------------------------
+# END OF DAY 1
+# -------------------------------
+print("\n--- End of Day 1 Learning ---")

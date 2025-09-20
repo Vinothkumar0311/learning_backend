@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "learingplatform-b6266",
+  "private_key_id": "bdee7477f41c319c76eb658c315fbc5c8b60c1fd",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCQyofa9KIBAis5\nvI2Yr2LmyDQtp8HRIOchAW4yhecBP+pcwcBqMPAE+xFL8NoriURC9Gzl7zQK+le9\nQNXCLfGAs8Xyt7dPvknPmUZCfChSS1ZdX5CWyMBunZFePqBjW+HByGDmT/UAlbam\npvjJQ+aa7JlpcRCLLEQh6N21HmYt8ryiVtMzJ3SwM6eF1Lvs3hSsa82mmmSqJFqj\nzUD8tk1PQv35C8uBeiASFtONAWIVHMri+ZvsXiTUGrzNWbV4FglA+KNwGSi1t8v5\nh/5uQz0rMgst5qr/BzvTOqcSF8MJRde/Cq7rI+goMBzugqA+3FA2boliMjcutg7A\nOat+/YsVAgMBAAECggEAHXRV9sDVRAdA69njpC/pmrEXjEIYN4bN/fTgif6bY7Gw\n53Wywud5rEm21xAEEd82t7gpfw0ONT2AI8vQsFPQUTJBDoM5E0vOkCDKHjRLr5IL\n26rZKxNjshzzuYxb7FqArn8o1zFk0d2i7nwBGFBr1RBUlRKfHvC+W3eXwoSQnL/6\nMte5MWiKqWY9sb32popBQmUfXrtpm9PN16G8TDD5QoDURHdIPXeWO546/f7DvV6z\nXkyhrHuiQ6jmi58ev+wSzsFZN5fJMbAlMiCubYnLIaSOcX+D+l22ZaYGLnNWBFca\nNqZZoyJ4gCAhCNI8t4S8ZUS5Ok+MrsHQjqc3rkzK8QKBgQDA4ERHjPIeEhH4syQg\nVfpIujQe3AHUVzjZh5cES2ClFPBCOEJuyPLA/cMYm7sh2Vvj8yTcm+qQ8SXkLpkd\nRh2WAlX/QqiXqsYUBTAdsDeCvbTeWkW0/0ju6Xh566VBT481uYTDP2hukHY2QuV+\nOU+7jCK+WwcYSXW1HfCayx8zpwKBgQDALZD4Yx83ZYHJZhcjc9kfzsNwWXtLIoEE\nTv1ml7u06UA/EcAht9dB1Liuph9uAhnUyoCkt6foY3jCaaVvlRM0IZlZHkoSIM8F\n3uC9D5x/c0FqxWG4SUrrr9ZhSyHZhdjDZjaSn0mTgPqgrimVqQt3+js7QzeVNjxK\n4LwAY+cS4wKBgHTCDnNl7lenxrtP7qmogoeuOMkJlA3v8xk0DIZr/whQIZVkq0qX\nWOTdeVIXS/QUuZzHXuQxepDdenukfcoL3PMnXNnWh2qw1ZHfBh6iwyfhIXGNIi+M\nbqE6MlVUAkkEGYSDVsw/QT/VMcptOrHrjcnR7mJfhm78YUYP5sw99Bh3AoGBAJR1\nnvyDdmYRIIY5O77DjAQqcoikV77fVNPDQbazmOpVFrCiQc7Kepv8fP9OjhEpxlLA\nbUjSKAA6d9uYSZk9jKxFGHXkFEyU09kxKGRlXvyGSQ72lFsNI7eXCwH2TJwB7kZk\n+9ug+fHdPcBLSwy2nol84a0SbCn0z/b4TcPvaV8JAoGAXiQqy4ZjDBSu4SIfYnFI\nViDRHmj2y4qCyPc4UOIhg6RRzc9nJQkpcgJbwnXrGZ/v0ONAi0YbX7WcSjQ/leRP\nQRS01EMzGC5R9yZ23PNkPSv83LTRH/0IwPgG0wYY8eawnYQVql6iriYg9xBMBNpZ\nowaJFXVlMOraHVMGzMHr3Qk=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@learingplatform-b6266.iam.gserviceaccount.com",
+  "client_id": "104059210508173834074",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40learingplatform-b6266.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
